@@ -1,0 +1,18 @@
+# Claude workflow notes (local only)
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Build output (for future use)
+dist/
